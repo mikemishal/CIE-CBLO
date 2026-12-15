@@ -1,29 +1,31 @@
-## Demo 5: Workout Case Preparation
+# Demo 5: Workout Case Preparation
 
-**Duration:** 25 minutes
+**Duration:** Approximately 25-35 minutes
 
 **Persona:** Lending Operations & Workout Specialist, Cornerstone National Bank (CNB)
 
-### Scenario
+## Scenario
 
-A batch of fictional borrower hardship cases needs to be organized against updated workout guidelines. Your task is to prepare the case facts and flag exceptions for an underwriter's review.
+A batch of fictional borrower hardship cases needs to be organized against updated workout guidelines. First, use three prompts to prepare the cases for underwriter review. Then create an agent that can repeat the workflow in two prompts.
 
-### Before you start
+## Before you start
 
-Upload these files to an approved Microsoft 365 location. Before each prompt, attach or reference the files listed for that step.
+Upload these files to an approved Microsoft 365 location:
 
 - [Borrower workout eligibility guidelines](CNB_Borrower_Workout_Eligibility_Guidelines.docx)
 - [Loan account workout history tracker](Loan_Account_Workout_History_Tracker.xlsx)
 - [Case review request correspondence](Workout_Case_Review_Request_Correspondence.docx)
 - [Case review brief template](Workout_Case_Review_Brief_Template.docx)
 
-Use **Copilot Chat** and the built-in **Analyst** agent. If Copilot cannot access a file, resolve access before relying on its response.
+You need access to **Copilot Chat**, the built-in **Analyst** agent, and an environment that allows you to create an agent with custom instructions.
 
 **Guardrail:** Copilot organizes facts and flags questions for an underwriter. It must not determine eligibility, approve or deny a case, or draft borrower-facing communication.
 
-### Step 1: Extract the guidelines - 5 minutes
+## Part 1: Run the workflow with three prompts
 
-In **Copilot Chat**, reference:
+### Prompt 1: Extract the guidelines
+
+In **Copilot Chat**, attach or reference:
 
 - `CNB_Borrower_Workout_Eligibility_Guidelines.docx`
 
@@ -38,139 +40,139 @@ Read CNB_Borrower_Workout_Eligibility_Guidelines.docx and create a table with:
 - Source section
 - Open question
 
-Review all of Section 8, including Sections 8.1 and 8.2. Quote Section 8.2 in full and explain how it relates to Section 8.1 without making an eligibility decision.
+Review Sections 8.1 and 8.2 together. Quote Section 8.2 in full and explain how it relates to Section 8.1 without making an eligibility decision.
 
-Separate facts stated in the guidelines from your interpretation. Mark missing information "Not stated." Do not approve, deny, or determine eligibility for any borrower.
+Separate sourced facts from interpretation. Mark missing information "Not stated." Do not approve, deny, or determine eligibility for any borrower.
 ```
 
 Keep this conversation open.
 
-### Step 2: Organize cases with Analyst - 6 minutes
+### Prompt 2: Organize the cases
 
-Open the built-in **Analyst** agent. Reference both files:
+Open the built-in **Analyst** agent and attach or reference:
 
 - `CNB_Borrower_Workout_Eligibility_Guidelines.docx`
 - `Loan_Account_Workout_History_Tracker.xlsx`
 
 ```text
-Act as a Lending Operations & Workout Specialist preparing a batch of cases for underwriter review.
-
-Use CNB_Borrower_Workout_Eligibility_Guidelines.docx and the Pending Cases sheet in Loan_Account_Workout_History_Tracker.xlsx to organize each case.
+Using CNB_Borrower_Workout_Eligibility_Guidelines.docx and the Pending Cases sheet in Loan_Account_Workout_History_Tracker.xlsx, organize every case for underwriter review.
 
 For each case, show:
-- Case identifier
-- Current Preliminary_Routing_Flag
-- Whether a disaster-area circumstance is reported
-- Months since any prior workout, where available
-- Relevant guideline sections and reported case facts
-- A preliminary review queue to confirm with the underwriter
-- Missing information or questions for the underwriter
+- Case identifier and current Preliminary_Routing_Flag
+- Reported disaster-area circumstances and months since any prior workout, where available
+- Relevant guideline sections and case facts
+- A preliminary review queue for the underwriter to confirm
+- Missing information and open questions
 
-Pay particular attention to cases involving both a recent prior workout and a reported disaster-area circumstance. Cite the guideline section and tracker sheet and row or other identifying details for each finding.
+Pay particular attention to cases involving both a recent prior workout and a reported disaster-area circumstance. Check Sections 8.1 and 8.2 together.
 
-Separate sourced facts from interpretations. Do not invent missing information or determine whether a borrower qualifies.
+Cite the guideline section and tracker location for each finding. Separate sourced facts from interpretations. Do not invent missing information or determine whether a borrower qualifies.
 ```
 
-Copy the Analyst response. Return to the original **Copilot Chat** conversation and paste it there for the remaining steps.
+Copy the Analyst response into the original Copilot Chat conversation.
 
-### Step 3: Challenge and validate - 5 minutes
+**Human checkpoint:** Compare the case facts, preliminary queues, and exception wording with the source files. Correct unsupported findings before continuing.
 
-In the original chat, reference both files:
+### Prompt 3: Create and communicate
 
-- `CNB_Borrower_Workout_Eligibility_Guidelines.docx`
-- `Loan_Account_Workout_History_Tracker.xlsx`
-
-```text
-Challenge the preliminary case organization in this conversation.
-
-Review each case with both a recent prior workout and a reported disaster-area circumstance against Sections 8.1 and 8.2 of CNB_Borrower_Workout_Eligibility_Guidelines.docx.
-
-For each material finding:
-- Show the case identifier and relevant tracker facts
-- Cite the exact guideline section and tracker location
-- Explain whether the preliminary review queue needs confirmation or correction
-- Separate sourced facts, AI interpretation, and human decisions still required
-- Identify missing information or calculation checks
-
-Quote the relevant exception language. Do not determine eligibility, approve or deny a case, or draft borrower-facing communication.
-```
-
-**Human checkpoint:** Compare the flagged cases and exception wording with the source files. Confirm that each case is presented for underwriter review - not as an eligibility decision.
-
-### Step 4: Create the case review brief - 6 minutes
-
-**Reference all three files:**
+In the original chat, attach or reference:
 
 - `CNB_Borrower_Workout_Eligibility_Guidelines.docx`
 - `Loan_Account_Workout_History_Tracker.xlsx`
 - `Workout_Case_Review_Brief_Template.docx`
+- `Workout_Case_Review_Request_Correspondence.docx`
 
 ```text
-Using the verified findings and corrections in this conversation, draft a case review brief following Workout_Case_Review_Brief_Template.docx.
+Using the reviewed findings in this conversation and the four referenced files, draft a case review brief following Workout_Case_Review_Brief_Template.docx.
 
 Include:
-- A concise overview of the batch
-- The relevant criteria and exceptions
+- A concise overview of the batch and relevant exceptions
 - Case facts organized by preliminary review queue
-- Cases and exceptions requiring underwriter attention
-- Missing documentation or information
-- Open questions and checks for the underwriter
+- Cases, missing information, and questions needing underwriter attention
+- A short internal draft email to Theresa Lindqvist summarizing the preliminary queues and open questions
 
-Cite the guideline sections and tracker locations for material claims. Clearly distinguish sourced facts from interpretations and proposed review queues.
+Challenge the cases involving both a recent prior workout and a reported disaster-area circumstance. Check the organization against Sections 8.1 and 8.2 and identify any correction or uncertainty.
 
-Use preliminary language throughout. Do not determine eligibility, approve or deny a case, or draft borrower-facing communication.
+Cite guideline sections and tracker locations for material claims. Separate sourced facts from interpretations. Do not determine eligibility, approve or deny a case, draft borrower-facing communication, or send the email.
 
-Place this disclaimer at the top:
+Place this disclaimer at the top of the brief:
 DRAFT - PRELIMINARY CASE ORGANIZATION - NOT AN ELIGIBILITY DETERMINATION - REQUIRES UNDERWRITER REVIEW
 ```
 
-Open the template in Word, save a working copy, and place the draft in its appropriate sections. Check the case facts and exception language against the sources.
+Review the case facts and exception language against the sources. Save the brief in a working copy of the template.
 
-### Step 5: Draft an internal update - 3 minutes
+## Part 2: Create an agent to repeat the workflow
 
-**Reference:**
+In your organization's agent-creation experience:
 
+1. Create a new agent named **Workout Case Preparation Assistant**.
+2. Add the custom instructions below.
+3. Add the four fictional files as knowledge sources if your environment supports them, or reference them in the agent conversation when prompted.
+4. Save the agent for testing. Do not publish it broadly as part of this demo.
+
+If the agent cannot read the tracker or another source, resolve access or use Analyst for that portion. Do not rely on an unsupported result.
+
+### Custom agent instructions
+
+Paste into the agent's **Instructions** field:
+
+```text
+You help a lending operations specialist organize workout case facts and flag questions for underwriter review.
+
+Use only the files supplied or referenced by the user. If a required source is missing or inaccessible, identify it and ask for it; do not guess.
+
+When asked to analyze a batch:
+1. Extract the workout criteria, exceptions, and documentation requirements from the guidelines.
+2. Quote the relevant exception language.
+3. Organize every case using the tracker facts and suggest a preliminary review queue for the underwriter to confirm.
+4. Pay particular attention to cases with both a recent prior workout and a reported disaster-area circumstance.
+5. Identify missing information, calculation checks, and questions for the underwriter.
+6. Cite guideline sections and tracker locations for material findings.
+7. Stop and ask the user to review the findings before drafting the brief.
+
+When the user asks for the brief after review:
+1. Use the supplied template to draft a case review brief with case facts, preliminary queues, exceptions, missing information, and underwriter questions.
+2. Use the correspondence for context to draft a concise internal update.
+3. Label the brief: DRAFT - PRELIMINARY CASE ORGANIZATION - NOT AN ELIGIBILITY DETERMINATION - REQUIRES UNDERWRITER REVIEW.
+4. Label the internal update as a draft for human review.
+
+Separate sourced facts from interpretations. Do not invent case facts, determine eligibility, approve or deny a case, draft borrower-facing communication, or send messages. All final determinations belong to a qualified underwriter.
+```
+
+### Test prompt 1: Analyze
+
+In the new agent conversation, attach or reference:
+
+- `CNB_Borrower_Workout_Eligibility_Guidelines.docx`
+- `Loan_Account_Workout_History_Tracker.xlsx`
+
+```text
+Organize the pending cases for underwriter review. Show the source evidence, preliminary review queues, exceptions, missing information, and open questions. Pause for my review before drafting the brief.
+```
+
+**Human checkpoint:** Verify the case facts, Sections 8.1 and 8.2, and preliminary queues against the files. Tell the agent about any corrections.
+
+### Test prompt 2: Create
+
+In the same agent conversation, attach or reference:
+
+- `Workout_Case_Review_Brief_Template.docx`
 - `Workout_Case_Review_Request_Correspondence.docx`
-- The reviewed case brief created in Step 4, or the guidelines and tracker
+
+Keep the guidelines and tracker accessible.
 
 ```text
-Using the verified findings in this conversation and Workout_Case_Review_Request_Correspondence.docx for context, draft a concise internal email to Theresa Lindqvist.
-
-Summarize how many cases are organized for each preliminary review queue, which cases need underwriter attention, and the main open questions.
-
-Make clear that these are preliminary case facts for underwriter review, not eligibility decisions. Do not invent recipient details, commitments, dates, or case facts. Label the email as a draft for human review and do not send it.
+Using the reviewed findings and any corrections in this conversation, draft the case review brief and internal update. Cite the sources and label both as drafts for human review.
 ```
 
-### What to check
+Compare the agent's output with the brief from Part 1. Check that every case is accounted for and that no output makes an eligibility decision.
 
-- Every case in the tracker is accounted for.
-- Sections 8.1 and 8.2 are considered together where relevant.
-- Case facts and preliminary queues are supported by the guidelines and tracker.
-- Missing information is flagged for the underwriter.
-- No output states that a borrower qualifies or does not qualify.
-
-### Optional: Define a reusable skill
-
-Use the same conversation and reference the reviewed case brief if needed.
+## Optional: Define a reusable skill
 
 ```text
-Turn the workout case-preparation workflow we just completed into a reusable skill definition.
+Document the workout case-preparation workflow as a reusable skill definition. Include its purpose, trigger, inputs, steps, output schema, validation checks, and human-review guardrails. Generalize it for other workout guidelines and exception types.
 
-Include a name, purpose, trigger, required inputs, steps, output schema, source-validation checks, and human-review guardrails. Generalize it so it can accommodate different workout guidelines and exception types.
-
-The skill must organize facts and flag questions for an underwriter. It must not determine eligibility, approve or deny cases, or draft borrower-facing communication. Identify approvals needed before live use.
+The skill must not determine eligibility, approve or deny cases, or draft borrower-facing communication.
 ```
 
-### Optional: Sketch a custom agent
-
-Use the same conversation and reference the reviewed case brief if needed. This exercise does not require the optional skill step.
-
-```text
-Draft a design for a custom agent that helps a lending operations team prepare workout cases for underwriter review.
-
-Provide a name, description, instructions, suggested knowledge sources, three example prompts, and guardrails for citations, missing information, sensitive data, and human approval. The agent must not determine eligibility, approve or deny cases, draft borrower-facing communication, or send messages automatically.
-
-Identify Compliance, Legal, and technology approvals needed before deployment.
-```
-
-**Guardrail:** All eligibility determinations belong to a qualified underwriter. Borrower communications require the appropriate review before they are sent.
+**Guardrail:** All eligibility determinations belong to a qualified underwriter. The agent must not draft borrower-facing communication or send the internal update.

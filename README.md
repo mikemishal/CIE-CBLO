@@ -12,9 +12,8 @@ and all data referenced in these files are fictional.
 | Demo 5: Workout Case Preparation Workflow | Lending Operations & Workout Specialist (West Des Moines) | Organizing borrower hardship workout cases against updated eligibility guidelines for underwriter review | [05-CBLO-Workout-Case-Preparation](05-CBLO-Workout-Case-Preparation/05-CBLO-Workout-Case-Preparation.md) |
 | Hands-On Lab: Consumer Banking and Lending Operations (25 min) | Contact Center & Business Enablement Lead | Prepare a script and rollout package for a program change | [Hands-On-Lab-Consumer-Banking-Lending-Operations](Hands-On-Lab-Consumer-Banking-Lending-Operations/Hands-On-Lab-Consumer-Banking-Lending-Operations.md) |
 
-Each demo is standalone and includes a complete workflow. Demo 4 includes creating a custom agent
-to repeat its workflow; Demo 5 includes an optional agent sketch. Skill exercises are optional.
-The built-in **Analyst** agent is used where indicated.
+Each demo is standalone and includes a complete workflow and a custom agent to repeat it.
+Skill exercises are optional. The built-in **Analyst** agent is used where indicated.
 
 > [!IMPORTANT]
 > Demo 5 (Workout Case Preparation) carries the strictest responsible-AI guardrail in this set:
