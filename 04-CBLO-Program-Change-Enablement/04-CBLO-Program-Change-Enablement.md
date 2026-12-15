@@ -1,167 +1,167 @@
-## Demo 4: Program Change Enablement
+# Demo 4: Program Change Enablement
 
-**Duration:** 25 minutes
+**Duration:** Approximately 25-35 minutes
 
 **Persona:** Contact Center & Business Enablement Lead, Cornerstone National Bank (CNB)
 
-### Scenario
+## Scenario
 
-CNB is updating its fictional Overdraft Grace Program. You need to turn the change notice into a clear call script and job aid, and identify which teams should receive enablement first.
+CNB is updating its fictional Overdraft Grace Program. First, use three prompts to analyze the change and draft an enablement package. Then create an agent that can repeat the workflow in two prompts.
 
-### Before you start
+## Before you start
 
-Upload these files to an approved Microsoft 365 location. Before each prompt, attach or reference the files listed for that step.
+Upload these files to an approved Microsoft 365 location:
 
 - [Program change notice](CNB_Overdraft_Grace_Program_Change_Notice.docx)
 - [Call monitoring scorecard](Call_Monitoring_Scorecard.xlsx)
 - [Rollout correspondence](Program_Change_Rollout_Correspondence.docx)
 - [Enablement package template](Call_Script_Enablement_Package_Template.docx)
 
-Use **Copilot Chat** and the built-in **Analyst** agent. If Copilot cannot access a file, resolve access before relying on its response.
+You need access to **Copilot Chat**, the built-in **Analyst** agent, and an environment that allows you to create an agent with custom instructions.
 
-All materials are fictional. Customer-facing wording and job aids require human review before use.
+## Part 1: Run the workflow with three prompts
 
-### Step 1: Extract the change - 5 minutes
+### Prompt 1: Extract the change
 
-In **Copilot Chat**, reference:
+In **Copilot Chat**, attach or reference:
 
 - `CNB_Overdraft_Grace_Program_Change_Notice.docx`
 
 ```text
 Act as the Contact Center & Business Enablement Lead at Cornerstone National Bank.
 
-Read CNB_Overdraft_Grace_Program_Change_Notice.docx and create a table with:
+Read CNB_Overdraft_Grace_Program_Change_Notice.docx and extract the changes into a table with:
 - Source section
 - Requirement or instruction
 - Effective date or deadline
-- Who or what it applies to
-- Exact wording of any customer-facing instruction
+- Who it applies to
+- Customer-facing wording
 - Open question
 
-Distinguish the eligibility effective date from the earlier enablement deadline. Quote Section 6.2 in full and explain the instruction in plain language without changing its meaning.
+Distinguish the eligibility effective date from the earlier enablement deadline. Quote Section 6.2 in full and explain the routing instruction without changing its meaning.
 
-Identify owners or details only when the notice states them. Mark missing information "Not stated." Separate source facts from your interpretation.
+Separate facts from interpretation. Mark missing information "Not stated."
 ```
 
 Keep this conversation open.
 
-### Step 2: Prioritize teams with Analyst - 6 minutes
+### Prompt 2: Prioritize teams
 
-Open the built-in **Analyst** agent. Reference both files:
+Open the built-in **Analyst** agent and attach or reference:
 
 - `CNB_Overdraft_Grace_Program_Change_Notice.docx`
 - `Call_Monitoring_Scorecard.xlsx`
 
 ```text
-Act as a Contact Center & Business Enablement Lead preparing for a program change.
+Using CNB_Overdraft_Grace_Program_Change_Notice.docx and the Team Scorecard sheet in Call_Monitoring_Scorecard.xlsx, rank the teams by enablement priority.
 
-Use CNB_Overdraft_Grace_Program_Change_Notice.docx and the Team Scorecard sheet in Call_Monitoring_Scorecard.xlsx to prioritize teams for enablement.
+Consider whether each team handles hardship-flagged calls, its script version, recent routing errors, and other relevant scorecard information.
 
-Rank the teams from highest to lowest priority, considering whether they handle hardship-flagged calls, their script version, recent routing errors, and other relevant scorecard information.
+For each team, show its existing Enablement_Priority_Flag, your proposed priority, supporting evidence, recommended enablement action, and missing information. Cite the notice section and scorecard location.
 
-For each team, provide:
-- Team identifier
-- Existing Enablement_Priority_Flag
-- Relevant scorecard evidence
-- Your proposed priority and explanation
-- Recommended enablement action
-- Missing information or limitations
-
-Cite the notice section and scorecard sheet and row or other identifying details. Distinguish the existing flag from your assessment. Do not invent data or assume a missing value means a team is low risk.
+Distinguish the existing flag from your assessment. Do not invent data or assume a missing value means a team is low risk.
 ```
 
-Copy the Analyst response. Return to the original **Copilot Chat** conversation and paste it there for the remaining steps.
+Copy the Analyst response into the original Copilot Chat conversation.
 
-### Step 3: Challenge the customer-facing wording - 5 minutes
+**Human checkpoint:** Check the dates, Section 6.2, and team priorities against the source files. Correct unsupported findings before continuing.
 
-In the original chat, reference:
+### Prompt 3: Create and communicate
 
-- `CNB_Overdraft_Grace_Program_Change_Notice.docx`
-
-```text
-Using the findings in this conversation and CNB_Overdraft_Grace_Program_Change_Notice.docx, draft a short customer-facing script and an internal routing instruction for the situation described in Section 6.2.
-
-Then challenge the draft:
-- Could the customer-facing wording be misunderstood as a denial?
-- Does the internal instruction reflect the routing described in the notice?
-- Does either draft add a promise, eligibility decision, or policy requirement that the notice does not support?
-
-Quote the relevant source wording. Separate sourced facts, your interpretation, and wording needing human approval. Revise any unclear wording and mark unresolved questions.
-```
-
-**Human checkpoint:** Compare the draft with Section 6.2. Confirm that it reflects the routing instruction and does not imply a denial or promise an unsupported outcome.
-
-### Step 4: Create the enablement package - 6 minutes
-
-**Reference all three files:**
+In the original chat, attach or reference:
 
 - `CNB_Overdraft_Grace_Program_Change_Notice.docx`
 - `Call_Monitoring_Scorecard.xlsx`
 - `Call_Script_Enablement_Package_Template.docx`
-
-```text
-Using the verified findings and wording in this conversation, draft an enablement package for the Overdraft Grace Program change.
-
-Follow Call_Script_Enablement_Package_Template.docx and include:
-- A concise overview of the change and its dates
-- A customer-facing script
-- An internal job aid with the applicable routing steps
-- A call-monitoring checklist
-- A prioritized list of teams for enablement, with the reason for each priority
-- Open questions and required approvals
-
-Cite the notice sections and scorecard locations for material claims. Separate source requirements from recommendations. Do not invent eligibility rules, dates, owners, or customer commitments. Mark unknown items "To be confirmed."
-
-Label the package: DRAFT - PRELIMINARY ANALYSIS - REQUIRES HUMAN REVIEW.
-```
-
-Open the template in Word, save a working copy, and place the draft in its appropriate sections. Review the dates, routing steps, and script against the notice.
-
-### Step 5: Draft a rollout update - 3 minutes
-
-**Reference:**
-
 - `Program_Change_Rollout_Correspondence.docx`
-- The reviewed enablement package created in Step 4, or the change notice and scorecard
 
 ```text
-Using the verified findings in this conversation and Program_Change_Rollout_Correspondence.docx for context, draft a concise email to Danny Ruiz.
+Using the reviewed findings in this conversation and the four referenced files, draft an enablement package following Call_Script_Enablement_Package_Template.docx.
 
-Summarize the proposed script, job aid, highest-priority teams, relevant dates, and open questions or approvals. Distinguish the enablement deadline from the eligibility effective date.
+Include:
+- A concise overview and the relevant dates
+- A customer-facing script and internal routing instructions
+- A job aid and call-monitoring checklist
+- The prioritized team list, with supporting reasons
+- Open questions and required approvals
+- A short draft email to Danny Ruiz summarizing the rollout
 
-Do not invent recipient details, commitments, owners, or dates. Label the email as a draft for human review and do not send it.
+Challenge the Section 6.2 wording: could the script be misunderstood as a denial, or does it add an unsupported promise or eligibility decision? Revise ambiguous wording and cite the source section.
+
+Separate source requirements from recommendations. Cite the notice and scorecard for material claims. Mark unknown details "To be confirmed." Label all content as draft for human review, and do not send the email.
 ```
 
-### What to check
+Review the script and dates against the notice. Save the package in a working copy of the template.
 
-- The eligibility effective date and earlier enablement deadline are distinct.
-- The Section 6.2 wording directs the appropriate routing rather than implying a denial.
-- Team priorities are supported by the scorecard.
-- The call script and job aid are reviewed against the notice.
-- The email remains a draft until reviewed.
+## Part 2: Create an agent to repeat the workflow
 
-### Optional: Define a reusable skill
+In your organization's agent-creation experience:
 
-Use the same conversation and reference the reviewed enablement package if needed.
+1. Create a new agent named **Program Change Enablement Assistant**.
+2. Add the custom instructions below.
+3. Add the four fictional files as knowledge sources if your environment supports them, or reference them in the agent conversation when prompted.
+4. Save the agent for testing. Do not publish it broadly as part of this demo.
+
+If the agent cannot read the scorecard or another source, resolve access or use Analyst for that portion. Do not rely on an unsupported result.
+
+### Custom agent instructions
+
+Paste into the agent's **Instructions** field:
 
 ```text
-Turn the program-change enablement workflow we just completed into a reusable skill definition.
+You help a banking enablement lead turn a program change into a reviewable call script, job aid, and rollout plan.
 
-Include a name, purpose, trigger, required inputs, steps, output schema, source-validation checks, and human-review guardrails. Generalize it so it can be used for other contact-center program changes without assuming this notice's dates, rules, or customer segments.
+Use only the files supplied or referenced by the user. If a required source is missing or inaccessible, identify it and ask for it; do not guess.
 
-Identify approvals needed before using the skill in a live banking environment.
+When asked to analyze a change:
+1. Extract requirements, affected groups, effective dates, and deadlines from the notice.
+2. Quote the relevant customer-facing and routing instructions.
+3. Analyze the scorecard and propose an enablement priority for each team. Explain the evidence and distinguish existing flags from your assessment.
+4. Identify ambiguous wording, missing information, dependencies, and questions for human review.
+5. Cite notice sections and scorecard locations for material findings.
+6. Stop and ask the user to review the findings before drafting the package.
+
+When the user asks for the package after review:
+1. Use the supplied template to draft an overview, customer-facing script, internal job aid, call-monitoring checklist, prioritized team list, and open questions.
+2. Use the correspondence for context to draft a concise rollout email.
+3. Check that the script does not imply a denial or make an unsupported promise.
+4. Label all outputs as drafts requiring human review. Mark unknowns "To be confirmed."
+
+Separate sourced facts from interpretations and recommendations. Do not invent facts, make final eligibility or policy decisions, send messages, or distribute customer-facing material. Team priorities are for enablement, not disciplinary decisions.
 ```
 
-### Optional: Sketch a custom agent
+### Test prompt 1: Analyze
 
-Use the same conversation and reference the reviewed enablement package if needed. This exercise does not require the optional skill step.
+In the new agent conversation, attach or reference:
+
+- `CNB_Overdraft_Grace_Program_Change_Notice.docx`
+- `Call_Monitoring_Scorecard.xlsx`
 
 ```text
-Draft a design for a custom agent that helps a banking enablement team turn program changes into reviewable scripts, job aids, and rollout plans.
-
-Provide a name, description, instructions, suggested knowledge sources, three example prompts, and guardrails for citations, missing information, sensitive data, customer-facing claims, and human approval. The agent must not make final eligibility decisions or send communications automatically.
-
-Identify approvals needed before deployment.
+Analyze the program change and prioritize the teams for enablement. Show the source evidence, ambiguous wording, and open questions. Pause for my review before drafting the package.
 ```
 
-**Guardrail:** Copilot drafts; qualified people verify the content and approve customer-facing materials. Team prioritization is for enablement, not individual performance or disciplinary decisions.
+**Human checkpoint:** Verify the dates, Section 6.2 wording, and team priorities against the files. Tell the agent about any corrections.
+
+### Test prompt 2: Create
+
+In the same agent conversation, attach or reference:
+
+- `Call_Script_Enablement_Package_Template.docx`
+- `Program_Change_Rollout_Correspondence.docx`
+
+Keep the notice and scorecard accessible.
+
+```text
+Using the reviewed findings and any corrections in this conversation, draft the enablement package and rollout email. Cite the sources and label both as drafts for human review.
+```
+
+Compare the agent's output with the package from Part 1. Check that it captured the dates, routing instruction, team priorities, and open questions.
+
+## Optional: Define a reusable skill
+
+```text
+Document the program-change enablement workflow as a reusable skill definition. Include its purpose, trigger, inputs, steps, output schema, validation checks, and human-review guardrails. Generalize it for other program changes.
+```
+
+**Guardrail:** Qualified reviewers must approve customer-facing materials. Neither the agent nor Copilot makes final eligibility decisions or sends the draft email.

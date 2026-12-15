@@ -12,8 +12,9 @@ and all data referenced in these files are fictional.
 | Demo 5: Workout Case Preparation Workflow | Lending Operations & Workout Specialist (West Des Moines) | Organizing borrower hardship workout cases against updated eligibility guidelines for underwriter review | [05-CBLO-Workout-Case-Preparation](05-CBLO-Workout-Case-Preparation/05-CBLO-Workout-Case-Preparation.md) |
 | Hands-On Lab: Consumer Banking and Lending Operations (25 min) | Contact Center & Business Enablement Lead | Prepare a script and rollout package for a program change | [Hands-On-Lab-Consumer-Banking-Lending-Operations](Hands-On-Lab-Consumer-Banking-Lending-Operations/Hands-On-Lab-Consumer-Banking-Lending-Operations.md) |
 
-Each demo is standalone and includes a complete workflow, with optional exercises for defining a
-reusable skill or sketching an agent. The built-in **Analyst** agent is used where indicated.
+Each demo is standalone and includes a complete workflow. Demo 4 includes creating a custom agent
+to repeat its workflow; Demo 5 includes an optional agent sketch. Skill exercises are optional.
+The built-in **Analyst** agent is used where indicated.
 
 > [!IMPORTANT]
 > Demo 5 (Workout Case Preparation) carries the strictest responsible-AI guardrail in this set:
@@ -30,7 +31,7 @@ reusable skill or sketching an agent. The built-in **Analyst** agent is used whe
    needs files to be in your tenant, not just saved locally.
 4. Carry the output from each step into the next rather than starting from a blank prompt
    each time.
-5. The skill and agent exercises are **optional**; each demo's core workflow stands on its own.
+5. Follow each demo's agent instructions; skill exercises are **optional**.
 6. The hands-on lab is also standalone. Its skill and agent exercises are optional.
 
 ## Required files
