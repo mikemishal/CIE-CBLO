@@ -31,7 +31,7 @@ Skill exercises are optional. The built-in **Analyst** agent is used where indic
 4. Carry the output from each step into the next rather than starting from a blank prompt
    each time.
 5. Follow each demo's agent instructions; skill exercises are **optional**.
-6. The hands-on lab is also standalone. Its skill and agent exercises are optional.
+6. The hands-on lab is also standalone. It includes an agent exercise and an optional skill exercise.
 
 ## Required files
 

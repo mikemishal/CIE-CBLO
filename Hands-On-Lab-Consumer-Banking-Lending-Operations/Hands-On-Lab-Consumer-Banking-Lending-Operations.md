@@ -1,4 +1,4 @@
-# Lab 2: Consumer Banking and Lending Operations
+# Hands-On Lab: Consumer Banking and Lending Operations
 
 **Duration:** 25 minutes
 
@@ -6,26 +6,24 @@
 
 ## Scenario
 
-CNB is updating its Returned Item Fee Reversal Program. You need to translate the change notice into customer-facing guidance, identify teams that may need additional support, and prepare a rollout package.
-
-You will use Copilot Chat and the built-in **Analyst** agent to extract requirements, prioritize teams, check customer-facing wording, and draft enablement materials.
+CNB is updating its fictional Returned Item Fee Reversal Program. Use three prompts to create a draft enablement package, then create an agent that can repeat the workflow in two prompts.
 
 ## Before you start
 
-Have access to Microsoft 365 Copilot Chat, Word, Excel, and the **Analyst** agent. Stage these fictional files in an approved Microsoft 365 location:
+Upload these files to an approved Microsoft 365 location:
 
-- [Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx](Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx)
-- [Lab_Call_Monitoring_Scorecard.xlsx](Lab_Call_Monitoring_Scorecard.xlsx)
-- [Lab_Fee_Reversal_Rollout_Correspondence.docx](Lab_Fee_Reversal_Rollout_Correspondence.docx)
-- [Call_Script_Enablement_Package_Template.docx](Call_Script_Enablement_Package_Template.docx)
+- [Returned Item Fee Reversal change notice](Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx)
+- [Call monitoring scorecard](Lab_Call_Monitoring_Scorecard.xlsx)
+- [Rollout correspondence](Lab_Fee_Reversal_Rollout_Correspondence.docx)
+- [Enablement package template](Call_Script_Enablement_Package_Template.docx)
 
-Attach or reference the named files in each step. If Copilot cannot access a file, resolve access before relying on its response. Use only the fictional lab data.
+You need **Copilot Chat**, the built-in **Analyst** agent, and access to create an agent with custom instructions.
 
-**Copying prompts:** On GitHub, hover over a prompt block and select the copy icon in its upper-right corner, then paste into Copilot. If the icon is unavailable, select and copy the prompt text.
+**Copy prompts:** On GitHub, hover over a prompt block and select the copy icon in its upper-right corner. Then paste the prompt into Copilot.
 
-**Important:** All scripts and job aids are drafts. Verify them against the notice and obtain the appropriate business, Compliance, and Legal reviews before use.
+## Part 1: Run the workflow - 15 minutes
 
-## Step 1: Extract the change - 5 minutes
+### Prompt 1: Extract the change - 4 minutes
 
 In **Copilot Chat**, attach or reference:
 
@@ -36,25 +34,24 @@ In **Copilot Chat**, attach or reference:
 ```text
 Act as the Contact Center & Business Enablement Lead at Cornerstone National Bank.
 
-Read Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx and create a table with these columns:
-
+Read Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx and extract the changes into a table with:
 - Source section
 - Requirement or instruction
 - Effective date or deadline
-- Who or what it applies to
-- Exact wording of any customer-facing instruction
+- Who it applies to
+- Customer-facing wording
 - Open question
 
-Distinguish the eligibility effective date from the enablement deadline. Quote Section 6.2 in full and explain the instruction in plain language without changing its meaning.
+Distinguish the eligibility effective date from the earlier enablement deadline. Quote Section 6.2 in full and explain the routing instruction without changing its meaning.
 
-Identify owners or details only when the notice states them. Mark missing information "Not specified." Separate facts in the notice from your interpretation.
+Separate sourced facts from interpretation. Mark missing information "Not stated."
 ```
 
-Keep this chat open.
+Keep this conversation open.
 
-## Step 2: Prioritize teams with Analyst - 6 minutes
+### Prompt 2: Prioritize teams - 5 minutes
 
-Open the built-in **Analyst** agent. Attach or reference both files:
+Open the built-in **Analyst** agent. Attach or reference:
 
 - `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
 - `Lab_Call_Monitoring_Scorecard.xlsx`
@@ -62,123 +59,125 @@ Open the built-in **Analyst** agent. Attach or reference both files:
 **Copy prompt:**
 
 ```text
-Act as a Contact Center & Business Enablement Lead preparing for a program change.
+Using Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx and Lab_Call_Monitoring_Scorecard.xlsx, rank the teams by enablement priority.
 
-Use Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx and Lab_Call_Monitoring_Scorecard.xlsx to prioritize teams for enablement.
+Consider whether each team handles military accounts, its script version, recent routing errors, and audit or re-audit status where available.
 
-Rank the teams from highest to lowest priority, considering whether they handle military accounts, their script version, recent routing errors, and audit or re-audit status where the scorecard contains those details.
+For each team, show the supporting scorecard evidence, proposed priority, recommended enablement action, and missing information. Cite the notice section and scorecard location.
 
-For each team, provide:
-- Team identifier
-- Relevant scorecard evidence
-- Priority and a clear explanation
-- Recommended enablement action
-- Missing information or limitations
-
-Cite the notice section and the scorecard sheet and row or other identifying details. Explain the ranking criteria and distinguish facts from recommendations. Do not invent data or assume a missing value means a team is low risk.
+Distinguish source facts from your assessment. Do not invent data or assume a missing value means a team is low risk.
 ```
 
-Copy the Analyst response. Return to your original Copilot Chat and paste the response into that conversation so it is available for the next step.
+Copy the Analyst response into the original Copilot Chat conversation.
 
-## Step 3: Challenge the customer-facing wording - 5 minutes
+**Human checkpoint:** Check the dates, Section 6.2, and team priorities against the source files. Correct unsupported findings before continuing.
 
-In the original **Copilot Chat** conversation, attach or reference:
+### Prompt 3: Create and communicate - 6 minutes
 
-- `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
-- `Lab_Call_Monitoring_Scorecard.xlsx`
-
-Use the extraction and the Analyst response already in the conversation.
-
-**Copy prompt:**
-
-```text
-Using the change notice and the findings in this conversation, draft a short customer-facing script and an internal routing instruction for the situation described in Section 6.2 of Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx.
-
-Then challenge the draft:
-- Could the customer-facing wording be misunderstood as a denial?
-- Does the internal instruction reflect the routing and urgency described in the notice?
-- Does either draft add a promise, eligibility decision, or policy requirement that the notice does not support?
-
-Quote the relevant source wording. Show a table separating sourced facts, your interpretation, and wording that needs human approval. Revise any unclear wording and mark unresolved questions.
-```
-
-**Human checkpoint:** Compare the proposed wording with Section 6.2. Confirm that it reflects the notice's routing instruction and does not imply a denial or promise an unsupported outcome.
-
-## Step 4: Create the enablement package - 7 minutes
-
-In the same chat, attach or reference:
+In the original chat, attach or reference:
 
 - `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
 - `Lab_Call_Monitoring_Scorecard.xlsx`
 - `Call_Script_Enablement_Package_Template.docx`
-
-**Copy prompt:**
-
-```text
-Using the verified findings and wording in this conversation, draft an enablement package for the Returned Item Fee Reversal Program.
-
-Follow Call_Script_Enablement_Package_Template.docx and include:
-- A concise overview of the change and its dates
-- A customer-facing script
-- An internal job aid with the applicable routing steps
-- A prioritized list of teams for enablement, with the reason for each priority
-- Open questions and required approvals
-
-Cite the notice sections and scorecard locations for material claims. Separate source requirements from recommendations. Do not invent eligibility rules, dates, owners, or customer commitments. Mark unknown items "To be confirmed" and label the package as a draft for review.
-```
-
-Open **Call_Script_Enablement_Package_Template.docx** in Word. Save a working copy and place the draft in the appropriate sections. Review the dates, routing steps, and customer-facing script against the notice.
-
-## Step 5: Draft the rollout response - 2 minutes
-
-In the same chat, attach or reference:
-
 - `Lab_Fee_Reversal_Rollout_Correspondence.docx`
 
-Use the verified findings already in the conversation.
+**Copy prompt:**
+
+```text
+Using the reviewed findings in this conversation and the four referenced files, draft an enablement package following Call_Script_Enablement_Package_Template.docx.
+
+Include:
+- A concise overview and relevant dates
+- A customer-facing script and internal routing instructions
+- A job aid
+- The prioritized team list, with supporting reasons
+- Open questions and required approvals
+- A short draft reply to the rollout correspondence
+
+Challenge the Section 6.2 wording: could the script be misunderstood as a denial, or does it add an unsupported promise or eligibility decision? Revise ambiguous wording and cite the source section.
+
+Separate source requirements from recommendations. Cite the notice and scorecard for material claims. Mark unknown details "To be confirmed." Label all content as draft for human review, and do not send the reply.
+```
+
+Review the script and dates against the notice. Save the package in a working copy of the template.
+
+## Part 2: Create and test an agent - 10 minutes
+
+In your organization's agent-creation experience:
+
+1. Create a new agent named **Fee Reversal Enablement Assistant**.
+2. Add the custom instructions below.
+3. Add the four fictional files as knowledge sources if your environment supports them, or reference them in the agent conversation when prompted.
+4. Save the agent for testing. Do not publish it broadly as part of this lab.
+
+If agent creation is unavailable, review the instructions below as an agent design. If the agent cannot read a source, resolve access or use Analyst for the scorecard; do not rely on an unsupported result.
+
+### Custom agent instructions
+
+Paste into the agent's **Instructions** field:
+
+```text
+You help a banking enablement lead turn a program change into a reviewable call script, job aid, and rollout plan.
+
+Use only the files supplied or referenced by the user. If a required source is missing or inaccessible, identify it and ask for it; do not guess.
+
+When asked to analyze a change:
+1. Extract requirements, affected groups, effective dates, and deadlines from the notice.
+2. Quote the relevant customer-facing and routing instructions.
+3. Analyze the scorecard and propose an enablement priority for each team. Explain the supporting evidence.
+4. Identify ambiguous wording, missing information, dependencies, and questions for human review.
+5. Cite notice sections and scorecard locations for material findings.
+6. Stop and ask the user to review the findings before drafting the package.
+
+When the user asks for the package after review:
+1. Use the supplied template to draft an overview, customer-facing script, internal job aid, prioritized team list, and open questions.
+2. Use the correspondence for context to draft a concise rollout reply.
+3. Check that the script does not imply a denial or make an unsupported promise.
+4. Label all outputs as drafts requiring human review. Mark unknowns "To be confirmed."
+
+Separate sourced facts from interpretations and recommendations. Do not invent facts, make final eligibility or policy decisions, send messages, or distribute customer-facing material. Team priorities are for enablement, not disciplinary decisions.
+```
+
+### Test prompt 1: Analyze
+
+In the new agent conversation, attach or reference:
+
+- `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
+- `Lab_Call_Monitoring_Scorecard.xlsx`
 
 **Copy prompt:**
 
 ```text
-Using the verified findings in this conversation and Lab_Fee_Reversal_Rollout_Correspondence.docx, draft a concise reply to the rollout correspondence.
-
-Summarize the proposed script and job aid, the highest-priority teams for enablement, the relevant dates, and any open questions or approvals. Use the correspondence for context and tone. Do not invent recipient details, commitments, owners, or dates. Label the response as a draft for human review and do not send it.
+Analyze the program change and prioritize the teams for enablement. Show the source evidence, ambiguous wording, and open questions. Pause for my review before drafting the package.
 ```
 
-Review the draft. **Do not send it as part of this lab.**
+**Human checkpoint:** Verify the dates, Section 6.2 wording, and team priorities against the files. Tell the agent about any corrections.
 
-## Completion checklist
+### Test prompt 2: Create
 
-- Extracted the change requirements and dates.
-- Used **Analyst** to prioritize teams using the scorecard.
-- Checked the Section 6.2 script and routing instruction against the notice.
-- Prepared a draft enablement package and rollout response.
-- Clearly marked unknowns and items requiring human review.
+In the same agent conversation, attach or reference:
 
-## Optional stretch: Create a reusable skill
+- `Call_Script_Enablement_Package_Template.docx`
+- `Lab_Fee_Reversal_Rollout_Correspondence.docx`
 
-This is **not required** for the 25-minute lab. In the same Copilot Chat conversation, no additional file is needed; use the workflow already in the conversation.
+Keep the notice and scorecard accessible.
 
 **Copy prompt:**
 
 ```text
-Turn the program-change enablement workflow we just completed into a reusable skill definition.
-
-Include a name, purpose, trigger, required inputs, step-by-step instructions, output schema, source-validation checks, and human-review guardrails. Generalize it so it can be used for other contact-center program changes without assuming this notice's dates, rules, or customer segments. Identify any configuration or approval needed before live use.
+Using the reviewed findings and any corrections in this conversation, draft the enablement package and rollout reply. Cite the sources and label both as drafts for human review.
 ```
 
-If your organization supports skill creation, use the result as a draft for its approved creation process.
+Compare the agent's output with the package from Part 1. Check the dates, routing instruction, team priorities, and open questions.
 
-## Optional stretch: Design a custom agent
+## Optional: Define a reusable skill
 
-This is **not required** for the 25-minute lab. No file is needed for this conceptual exercise.
+No additional file is needed; use the workflow already in your conversation.
 
 **Copy prompt:**
 
 ```text
-Draft a design for a custom agent that helps a banking enablement team turn program changes into reviewable scripts, job aids, and rollout plans.
-
-Provide a name, description, instructions, suggested knowledge sources, three example prompts, and guardrails for source citations, missing information, sensitive data, customer-facing claims, and human approval. The agent must not make final eligibility decisions or send communications automatically. Identify approvals needed before deployment.
+Document the program-change enablement workflow as a reusable skill definition. Include its purpose, trigger, inputs, steps, output schema, validation checks, and human-review guardrails. Generalize it for other program changes.
 ```
 
-Create or configure an agent only if your organization permits it; otherwise, keep the design as a draft.
+**Guardrail:** Qualified reviewers must approve customer-facing materials. Neither the agent nor Copilot makes final eligibility decisions or sends the draft reply.
