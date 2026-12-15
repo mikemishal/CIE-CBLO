@@ -10,23 +10,16 @@ and all data referenced in these files are fictional.
 | --- | --- | --- | --- |
 | Demo 4: Program Change Enablement Workflow | Contact Center & Business Enablement Lead (San Antonio) | Turning a program change notice into a validated call script, job aid, and prioritized team list | [04-CBLO-Program-Change-Enablement](04-CBLO-Program-Change-Enablement/04-CBLO-Program-Change-Enablement.md) |
 | Demo 5: Workout Case Preparation Workflow | Lending Operations & Workout Specialist (West Des Moines) | Organizing borrower hardship workout cases against updated eligibility guidelines for underwriter review | [05-CBLO-Workout-Case-Preparation](05-CBLO-Workout-Case-Preparation/05-CBLO-Workout-Case-Preparation.md) |
-| Hands-On Lab: Consumer Banking and Lending Operations (25 min) | Contact Center & Business Enablement Lead | Apply the Demo 4 workflow to a new, unseen program change notice | [Hands-On-Lab-Consumer-Banking-Lending-Operations](Hands-On-Lab-Consumer-Banking-Lending-Operations/Hands-On-Lab-Consumer-Banking-Lending-Operations.md) |
+| Hands-On Lab: Consumer Banking and Lending Operations (25 min) | Contact Center & Business Enablement Lead | Prepare a script and rollout package for a program change | [Hands-On-Lab-Consumer-Banking-Lending-Operations](Hands-On-Lab-Consumer-Banking-Lending-Operations/Hands-On-Lab-Consumer-Banking-Lending-Operations.md) |
 
-Each demo follows the same **Workflow → Skill (optional) → Agent (optional)** teaching arc:
-
-- **Part A (required):** a complete, runnable workflow using only standard Microsoft 365
-  Copilot surfaces (Chat, Word, Excel, Outlook) and, where noted, the built-in **Analyst**
-  agent — this alone is a full, successful demo.
-- **Part B (optional):** documents the proven workflow as a named, reusable skill definition.
-- **Part C (optional, forward-looking):** a conceptual sketch of what a shared agent built on
-  that skill could look like. Nothing in Part C is built or deployed live.
+Each demo is standalone and includes a complete workflow, with optional exercises for defining a
+reusable skill or sketching an agent. The built-in **Analyst** agent is used where indicated.
 
 > [!IMPORTANT]
 > Demo 5 (Workout Case Preparation) carries the strictest responsible-AI guardrail in this set:
 > Copilot organizes case facts and flags exceptions for human underwriter review. It must never
 > state an eligibility determination or draft borrower-facing communication. This is called out
-> repeatedly inside the demo instructions — read the "Responsible AI notes" section before
-> presenting.
+> throughout the demo instructions — review its guardrails before presenting.
 
 ## How to use
 
@@ -37,11 +30,8 @@ Each demo follows the same **Workflow → Skill (optional) → Agent (optional)*
    needs files to be in your tenant, not just saved locally.
 4. Carry the output from each step into the next rather than starting from a blank prompt
    each time.
-5. Parts B and C in each demo are **optional** — completing Part A alone is a complete,
-   successful demo.
-6. The hands-on lab applies Demo 4's workflow to a brand-new, unseen scenario — try the demo
-   first, then the lab, to see the workflow generalize. Agent creation in the lab's stretch
-   section is **optional** too.
+5. The skill and agent exercises are **optional**; each demo's core workflow stands on its own.
+6. The hands-on lab is also standalone. Its skill and agent exercises are optional.
 
 ## Required files
 
@@ -64,7 +54,7 @@ Each demo follows the same **Workflow → Skill (optional) → Agent (optional)*
 - [Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx](https://raw.githubusercontent.com/mikemishal/CIE-CBLO/main/Hands-On-Lab-Consumer-Banking-Lending-Operations/Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx)
 - [Lab_Call_Monitoring_Scorecard.xlsx](https://raw.githubusercontent.com/mikemishal/CIE-CBLO/main/Hands-On-Lab-Consumer-Banking-Lending-Operations/Lab_Call_Monitoring_Scorecard.xlsx)
 - [Lab_Fee_Reversal_Rollout_Correspondence.docx](https://raw.githubusercontent.com/mikemishal/CIE-CBLO/main/Hands-On-Lab-Consumer-Banking-Lending-Operations/Lab_Fee_Reversal_Rollout_Correspondence.docx)
-- [Call_Script_Enablement_Package_Template.docx](https://raw.githubusercontent.com/mikemishal/CIE-CBLO/main/Hands-On-Lab-Consumer-Banking-Lending-Operations/Call_Script_Enablement_Package_Template.docx) (the **same** template reused from Demo 4, on purpose — proves the documented workflow generalizes to unseen material)
+- [Call_Script_Enablement_Package_Template.docx](https://raw.githubusercontent.com/mikemishal/CIE-CBLO/main/Hands-On-Lab-Consumer-Banking-Lending-Operations/Call_Script_Enablement_Package_Template.docx)
 
 > [!IMPORTANT]
 > Files downloaded from GitHub may open in Microsoft Office **Protected View**
