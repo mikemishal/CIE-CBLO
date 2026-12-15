@@ -21,11 +21,17 @@ Have access to Microsoft 365 Copilot Chat, Word, Excel, and the **Analyst** agen
 
 Attach or reference the named files in each step. If Copilot cannot access a file, resolve access before relying on its response. Use only the fictional lab data.
 
+**Copying prompts:** On GitHub, hover over a prompt block and select the copy icon in its upper-right corner, then paste into Copilot. If the icon is unavailable, select and copy the prompt text.
+
 **Important:** All scripts and job aids are drafts. Verify them against the notice and obtain the appropriate business, Compliance, and Legal reviews before use.
 
 ## Step 1: Extract the change - 5 minutes
 
-In **Copilot Chat**, attach the change notice and paste:
+In **Copilot Chat**, attach or reference:
+
+- `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
+
+**Copy prompt:**
 
 ```text
 Act as the Contact Center & Business Enablement Lead at Cornerstone National Bank.
@@ -48,7 +54,12 @@ Keep this chat open.
 
 ## Step 2: Prioritize teams with Analyst - 6 minutes
 
-Open the built-in **Analyst** agent. Attach the change notice and scorecard, then paste:
+Open the built-in **Analyst** agent. Attach or reference both files:
+
+- `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
+- `Lab_Call_Monitoring_Scorecard.xlsx`
+
+**Copy prompt:**
 
 ```text
 Act as a Contact Center & Business Enablement Lead preparing for a program change.
@@ -71,7 +82,14 @@ Copy the Analyst response. Return to your original Copilot Chat and paste the re
 
 ## Step 3: Challenge the customer-facing wording - 5 minutes
 
-In the original chat, with the notice and scorecard accessible, paste:
+In the original **Copilot Chat** conversation, attach or reference:
+
+- `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
+- `Lab_Call_Monitoring_Scorecard.xlsx`
+
+Use the extraction and the Analyst response already in the conversation.
+
+**Copy prompt:**
 
 ```text
 Using the change notice and the findings in this conversation, draft a short customer-facing script and an internal routing instruction for the situation described in Section 6.2 of Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx.
@@ -88,7 +106,13 @@ Quote the relevant source wording. Show a table separating sourced facts, your i
 
 ## Step 4: Create the enablement package - 7 minutes
 
-In the same chat, attach or reference the enablement template, notice, and scorecard, then paste:
+In the same chat, attach or reference:
+
+- `Lab_CNB_Returned_Item_Fee_Reversal_Change_Notice.docx`
+- `Lab_Call_Monitoring_Scorecard.xlsx`
+- `Call_Script_Enablement_Package_Template.docx`
+
+**Copy prompt:**
 
 ```text
 Using the verified findings and wording in this conversation, draft an enablement package for the Returned Item Fee Reversal Program.
@@ -107,7 +131,13 @@ Open **Call_Script_Enablement_Package_Template.docx** in Word. Save a working co
 
 ## Step 5: Draft the rollout response - 2 minutes
 
-In the same chat, attach or reference the correspondence file and paste:
+In the same chat, attach or reference:
+
+- `Lab_Fee_Reversal_Rollout_Correspondence.docx`
+
+Use the verified findings already in the conversation.
+
+**Copy prompt:**
 
 ```text
 Using the verified findings in this conversation and Lab_Fee_Reversal_Rollout_Correspondence.docx, draft a concise reply to the rollout correspondence.
@@ -127,7 +157,9 @@ Review the draft. **Do not send it as part of this lab.**
 
 ## Optional stretch: Create a reusable skill
 
-This is **not required** for the 25-minute lab. In Copilot Chat, paste:
+This is **not required** for the 25-minute lab. In the same Copilot Chat conversation, no additional file is needed; use the workflow already in the conversation.
+
+**Copy prompt:**
 
 ```text
 Turn the program-change enablement workflow we just completed into a reusable skill definition.
@@ -139,7 +171,9 @@ If your organization supports skill creation, use the result as a draft for its 
 
 ## Optional stretch: Design a custom agent
 
-This is **not required** for the 25-minute lab. Paste:
+This is **not required** for the 25-minute lab. No file is needed for this conceptual exercise.
+
+**Copy prompt:**
 
 ```text
 Draft a design for a custom agent that helps a banking enablement team turn program changes into reviewable scripts, job aids, and rollout plans.
